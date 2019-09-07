@@ -1,5 +1,5 @@
 Welcome to the World Of Code wiki!
-# Home
+### Documentation
 * [Technical documentation][tech_docs]
 * [User manual][user_manual]
 
