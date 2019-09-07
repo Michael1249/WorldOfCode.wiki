@@ -1,0 +1,1 @@
+* [Coding Style](https://github.com/Michael1249/WorldOfCode/wiki/Coding-Style)
