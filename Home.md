@@ -11,6 +11,6 @@ Welcome to the World Of Code wiki!
 ### The Project
 World Of Code is cross platform framework, provide simple way to create games where player isn't human, but script, wrote by human.
 
-As user of framework, you can write any game/simulation using base game structure. As host, you can run a game, control it, and play with friends. As client, you can join to a server, push your code, and see what happened.
+As developer, you can write any game/simulation using base game structure. As host, you can run a game, control it, and play with friends. As client, you can join to a server, push your code, and see what happened.
 
 World of code use remote terminal as main user interface for all standard features, which also could be expanded with custom GUI.   
