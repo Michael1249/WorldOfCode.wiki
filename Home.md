@@ -13,4 +13,4 @@ World Of Code is cross platform framework, provide simple way to create games wh
 
 As user of framework, you can write any game/simulation using base game structure. As host, you can run a game, control it, and play with friends. As client, you can join to a server, push your code, and see what happened.
 
-World of code use remote terminal as main interface for all standard features, which also could be expanded via custom GUI.   
+World of code use remote terminal as main user interface for all standard features, which also could be expanded with custom GUI.   
