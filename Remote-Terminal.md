@@ -20,6 +20,16 @@ and provide controll for remote logic, using simple "command line syntax".
    * exit
 1. Standard commands can not be removed.
 ## Commands
-todo
+1. command can be added or removed from service dynamicly during service life
+1. command can be called by user using command syntax
 ## Command Syntax
-todo
+1. for call command used next template: [service name] [command name] [argument1] [argument2] ... .
+1. Service/Command name:
+   * is a single word without spaces
+   * consists of characters : 'a-z' and '_'
+   * in lowercase 
+   * with a maximum length of 12 characters
+1. Commad can have n-th amount of arguments
+1. todo
+   
+
