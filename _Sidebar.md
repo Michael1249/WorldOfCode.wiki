@@ -2,6 +2,7 @@
 * [Home](https://github.com/Michael1249/WorldOfCode/wiki)
 * [Technical Documentation](https://github.com/Michael1249/WorldOfCode/wiki/Technical-Documentation)
   * [Technical Task](https://github.com/Michael1249/WorldOfCode/wiki/Technical-Task)
+    * [Remote terminal](https://github.com/Michael1249/WorldOfCode/wiki/Remote-Terminal)
   * [Enviroment and Develop Instruments](https://github.com/Michael1249/WorldOfCode/wiki/Enviroment-and-Develop-Instruments)
   * [Conventions](https://github.com/Michael1249/WorldOfCode/wiki/Conventions)
     * [Coding Style](https://github.com/Michael1249/WorldOfCode/wiki/Coding-Style)
